@@ -25,9 +25,10 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cu
 .c .a img{width:100%;height:100%;object-fit:cover}
 .c .f{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .c .np{position:absolute;inset:82.4% 9% 6.2%;display:grid;place-items:center;font-size:9cqw;line-height:1;white-space:nowrap;text-shadow:0 1px 3px #000}
+.c .ss{position:absolute;left:50%;bottom:5cqw;width:70cqw;height:14cqw;translate:-50% 0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.2l2.7 5.7 6.2.8-4.6 4.3 1.2 6.2L10 15.2l-5.5 3 1.2-6.2L1.100 7.7l6.2-.8z' fill='%23635242' stroke='%23180b04' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E") 0/14cqw 14cqw repeat-x;pointer-events:none;filter:drop-shadow(0 1px 2px #000)}.c .ss::after{content:"";position:absolute;inset:0;width:calc(var(--n)*14cqw);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.2l2.7 5.7 6.2.8-4.6 4.3 1.2 6.2L10 15.2l-5.5 3 1.2-6.2L1.100 7.7l6.2-.8z' fill='%23ffd23f' stroke='%23180b04' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E") 0/14cqw 14cqw repeat-x}.c:has(.np) .ss{bottom:19cqw}.st i{font-style:normal;color:#5b4a3b}
 .c .tag{position:absolute;left:50%;top:-6px;translate:-50% 0;background:#8f1f1f;color:#fff;font-size:13px;font-weight:700;line-height:20px;padding:0 8px;border-radius:3px;white-space:nowrap;box-shadow:0 1px 4px #000a}
 .c .tag.n{background:#d8a245;color:#241203}
-.st{color:var(--g);letter-spacing:1px;font-size:14px;line-height:1}
+.st{color:#ffd23f;letter-spacing:1px;font-size:14px;line-height:1}
 
 /* 게임 화면 */
 .all{display:contents}.pg{flex:1;min-height:0;display:flex;flex-direction:column}
@@ -52,7 +53,7 @@ canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-in
 .gear svg{filter:drop-shadow(0 1px 3px #000)}
 .pt{position:relative;z-index:4;display:flex;justify-content:center;gap:5px;--h:clamp(84px,14dvh,112px);margin-top:-30px;padding:9px 10px 3px;pointer-events:none}
 .pt button{position:relative;flex:0 1 calc(var(--h)*5/7);align-self:flex-start;border-radius:5px;box-shadow:0 4px 12px #000c;transition:filter .2s;pointer-events:auto}
-.pt button>i{position:absolute;right:5px;bottom:5px;width:20px;height:20px;display:grid;place-items:center;border-radius:50%;background:#120a0bd9;color:#ffd98d}.pt i svg{width:14px;height:14px;stroke-width:2.400}
+.pt button>i{position:absolute;right:5px;top:5px;width:20px;height:20px;display:grid;place-items:center;border-radius:50%;background:#120a0bd9;color:#ffd98d}.pt i svg{width:14px;height:14px;stroke-width:2.400}
 .pt .a img{transform:scale(1.42)}
 .pt .nx{filter:brightness(1.18)}.pt .nx::after{content:"";position:absolute;inset:0;border-radius:5px;box-shadow:inset 0 0 0 2px #ffd36a,inset 0 0 16px #ff9a3caa}
 .ld{position:absolute;inset:0;display:grid;place-items:center;align-content:center;gap:16px;padding:0 24px;text-align:center;color:var(--dim);font-size:15px}.ld img{width:92px}.ld h1{font-size:38px;letter-spacing:.05em;color:#f3d9a4;text-shadow:0 3px 14px #000}
@@ -764,7 +765,7 @@ return{load,pre,has:k=>!!HC[k],
 {
 /* 정식 게임은 0, 테스트 버전은 1. make_test.py 가 바꿔 넣는다 */
 const TRY=0;
-const G=['노말','레어','에픽','유니크','전설'],GC=['#bdb5a8','#62b0f2','#c07cf5','#ff6a57','#ffc04a'],MUL=[1,1.8,3.2,6,12],NEED=[2,4,8,16],ODD=[60,25,10,4,1],PITY=100;
+const G=['노말','레어','에픽','유니크','전설'],GC=['#bdb5a8','#62b0f2','#c07cf5','#ff6a57','#ffc04a'],MUL=[1,1.8,3.2,6,12,20,32,50,76],NEED=[2,4,8,16],ODD=[60,25,10,4,1],PITY=100;
 /* 계열: 같은 계열을 2, 3, 4명 모으면 전투력이 BUF 만큼 오르고, 계열마다 다른 덤이 같은 만큼 붙는다 */
 const FAM=[['기사단','경험치'],['야수','누르는 공격'],['망령','골드'],['무법자','보스 아이템 하나 더'],['신비','필살기 피해']],BUF=[0,0,10,20,35];
 const FK=['knight spartan crusader gladiator jouster lion clock general seraph','fox lizard minotaur werewolf owl monkey crow tiger spider deer','plague reaper demon headsman scarecrow pumpkin mummy gargoyle jiangshi anubis','ranger viking pirate dwarf ninja gunner dokkaebi diver orc jester','mage frost pharaoh shaman tengu medusa thunder kraken phoenix dragonking astral'].map(l=>l.split(' '));
@@ -889,14 +890,17 @@ const LMAX=5000,REST=28800,UNIT=['','만','억','조','경','해','자','양','�
 const f=n=>{if(!(n>0))return'0';if(n==1/0)return'∞';if(n<1e4)return Math.floor(n).toLocaleString('ko');let i=0;while(n>=1e4&&i<12){n/=1e4;i++}
  if(n<1e4)return(n<100?Math.floor(n*10+1e-6)/10:Math.floor(n)).toLocaleString('ko')+UNIT[i];
  const e=Math.floor(Math.log10(n));return(n/10**e).toFixed(1)+'×10'+String(48+e).replace(/\d/g,d=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[d])};
-const own=s=>Object.entries(s.h).filter(([i])=>H[i]).map(([i,o])=>({...H[i],...o}));
-const pw=(s,h)=>100*MUL[h.g]*1.07**(s.lv-1);
-const best=s=>own(s).sort((a,b)=>MUL[b.g]-MUL[a.g]||b.d-a.d||a.id-b.id);
+/* 등급(g)은 태어날 때 정해져 바뀌지 않는다. 승급하면 별이 하나씩 늘고(a, 0~4) 한 등급 위의 힘을 얻는다.
+   기록(s.h)에는 옛 기록과 이어지도록 g 에 "등급 + 늘어난 별"을 그대로 적는다 */
+const mg=(c,o)=>o?{...c,a:o.g-c.g,d:o.d}:c,mu=h=>MUL[h.g+(h.a||0)];
+const own=s=>Object.entries(s.h).filter(([i])=>H[i]).map(([i,o])=>mg(H[i],o));
+const pw=(s,h)=>100*mu(h)*1.07**(s.lv-1);
+const best=s=>own(s).sort((a,b)=>mu(b)-mu(a)||b.d-a.d||a.id-b.id);
 /* s.p 는 손으로 고른 네 명, s.cm 은 추천 조합(계열 번호)이다. 둘 다 없으면 가장 센 네 명이 저절로 나간다.
    추천 조합은 그 계열이 두 명 이상 들어간 것 중 "힘 x 그 계열의 덤"이 가장 큰 네 명이라서, 영웅이 늘거나 세지면 알아서 바뀐다 */
 const team=s=>{const l=best(s),m=(s.p||[]).map(i=>l.find(h=>h.id==i)).filter(Boolean);if(m.length||l.length<5)return[...m,...l.filter(h=>!m.includes(h))].slice(0,4);
  /* 저절로 나갈 때는 조합까지 쳐서 가장 센 네 명을 고른다. 계열마다 센 순서로 몇 명씩 데려갈지 70가지만 보면 된다 */
- const F=FAM.map((_,r)=>l.filter(h=>h.r==r)),sum=t=>t.reduce((a,h)=>a+MUL[h.g],0)*(1+boost(t)/100)*(1+extra(t,s.cm)/100);const must=s.cm!=null&&F[s.cm].length>1;let t=l.slice(0,4),v=must?0:sum(t)*(1+1e-9);
+ const F=FAM.map((_,r)=>l.filter(h=>h.r==r)),sum=t=>t.reduce((a,h)=>a+mu(h),0)*(1+boost(t)/100)*(1+extra(t,s.cm)/100);const must=s.cm!=null&&F[s.cm].length>1;let t=l.slice(0,4),v=must?0:sum(t)*(1+1e-9);
  for(const c of CMB){if(must&&c[s.cm]<2||c.some((n,r)=>n>F[r].length))continue;const u=c.flatMap((n,r)=>F[r].slice(0,n)),w=sum(u);if(w>v){v=w;t=u}}return l.filter(h=>t.includes(h))};
 const combo=t=>FAM.map((_,r)=>({r,n:t.filter(h=>h.r==r).length})).filter(o=>o.n>1).map(o=>({...o,p:BUF[o.n]})),boost=t=>combo(t).reduce((a,o)=>a+o.p,0),extra=(t,r)=>{const o=r==null?0:combo(t).find(o=>o.r==r);return o?o.p:0},perk=(s,r)=>extra(team(s),r)/100;
 const CMB=[];for(let i=0;i<3125;i++){const c=[0,1,2,3,4].map(k=>Math.floor(i/5**k)%5);if(c.reduce((a,b)=>a+b)==4)CMB.push(c)}
@@ -922,9 +926,9 @@ const pool=(s,k)=>[...[0,1,2,3].map(i=>s.e[i*3+k]).filter(c=>c>=0),...s.b.filter
 const WO=[0,0,.6,.5,.2,.35,.35],worth=(c,a)=>{const x=it(c);return(x.k<2?a:.5)*IV[x.k][x.g]+x.o.reduce((n,[t,v])=>n+v*(t==1?a:WO[t]),0)};
 /* 가진 것으로 가장 좋게 끼는 법. 종류마다 어느 것을 어느 자리에 둘지 모든 경우 중 가장 나은 것을 찾는다.
    n 은 바뀌는 자리 수다. 끼던 것끼리 자리만 바꾸는 것은 하지 않는다(영웅을 바꿔도 장비가 제자리에 있도록) */
-const plan=s=>{const t=team(s),N=t.length,all=t.reduce((a,h)=>a+MUL[h.g],0),e=[...s.e];let n=0;
+const plan=s=>{const t=team(s),N=t.length,all=t.reduce((a,h)=>a+mu(h),0),e=[...s.e];let n=0;
  for(const k of[0,1,2]){let D=[[0,[]]];const was=[0,1,2,3].map(i=>s.e[i*3+k]);[...was.map((c,i)=>[c,i]),...s.b.filter(c=>it(c).k==k).map(c=>[c,-1])].forEach(([c,at0])=>{if(c<0)return;const X=[...D];
-   t.forEach((h,i)=>{const a=MUL[h.g]/all,v=worth(c,a)+(k<2?a:.5)*IS[k]*s.w[i*3+k]+1e3+(at0==i?1e-6:0);D.forEach((o,m)=>{if(!o||m>>i&1)return;const q=m|1<<i;if(!X[q]||o[0]+v>X[q][0]){const l=[...o[1]];l[i]=c;X[q]=[o[0]+v,l]}})});D=X});
+   t.forEach((h,i)=>{const a=mu(h)/all,v=worth(c,a)+(k<2?a:.5)*IS[k]*s.w[i*3+k]+1e3+(at0==i?1e-6:0);D.forEach((o,m)=>{if(!o||m>>i&1)return;const q=m|1<<i;if(!X[q]||o[0]+v>X[q][0]){const l=[...o[1]];l[i]=c;X[q]=[o[0]+v,l]}})});D=X});
   const l=D.reduce((a,o)=>o&&o[0]>a[0]?o:a,[0,[]])[1],now=[0,1,2,3].map(i=>i<N&&l[i]||-1),key=a=>a.filter(c=>c>=0).sort().join();
   if(key(was)!=key(now)||now.filter(c=>c>=0).length!=was.slice(0,N).filter(c=>c>=0).length)now.forEach((c,i)=>{if(c!=e[i*3+k]){e[i*3+k]=c;if(c>=0)n++}})}return{e,n}};
 const wear=(s,e)=>{const b=[];for(const k of[0,1,2]){const l=pool(s,k);for(let i=0;i<4;i++){const j=l.indexOf(e[i*3+k]);if(j>=0)l.splice(j,1)}b.push(...l)}s.b=b;s.e=e;return trim(s)};
@@ -940,7 +944,7 @@ const P=s=>{const t=team(s);return t.reduce((a,h,i)=>a+sp(s,t,i),0)};
 /* 층마다 어울리는 레벨, 넷의 평균 등급 배수, 한 마리에 걸릴 시간을 정하고 체력과 경험치를 거기에 맞춘다.
    보통 운인 사람이 몇 층에 있든 한 마리에 5~7초, 보스에 15~20초쯤 걸린다(등장과 쓰러짐 포함). 영웅 50명(14/13/11/7/5)에 맞춘 값이다.
    영웅 수를 늘리면 뽑기가 묽어지니 mulF 를 다시 맞춰야 한다 */
-const lvR=st=>1+5*(st**.65-1),lvF=st=>Math.min(LMAX,lvR(st)),mulF=st=>1.2+10.8*(1-Math.exp(-(((st-1)/45)**.75))),secF=st=>2.9+1.3*(1-Math.exp(-(st-1)/4));
+const lvR=st=>1+5*(st**.65-1),lvF=st=>Math.min(LMAX,lvR(st)),mulF=st=>{const x=st-1;return Math.min(76,1.2+1.36*x**1.57/(x+1.5))},secF=st=>2.9+1.3*(1-Math.exp(-(st-1)/4));
 /* 조합과 아이템으로 보통 이만큼 더 세진다. 여기에 맞춰 몬스터도 단단해진다 */
 const gearF=st=>1.08+1.02*Math.log(1+(st-1)/15);
 /* 보스 체력은 보통 몬스터의 몇 배인지. 처음 몇 층은 가볍게, 나중에는 여섯 배 가까이 */
@@ -949,19 +953,20 @@ const need=l=>100*1.12**(l-1),hpM=s=>Math.round(120*secF(s.st)*mulF(s.st)*gearF(
 const exM=st=>need(lvF(st))*(lvR(st+1)-lvR(st))/(4+bossF(st));
 /* 자리를 비운 동안의 초당 경험치 */
 const expM=s=>1+perk(s,0)+bon(s,2)/100,kps=s=>1/(hpM({st:s.st,k:0})/(.34*P(s))+1.7),xps=s=>exM(s.st)*expM(s)*kps(s),gps=s=>goldK(s.st)*goldM(s)*kps(s);
-const rdy=h=>h.g<4&&h.d>=NEED[h.g],cnt=s=>own(s).filter(rdy).length;
+const rdy=h=>h.a<4&&h.d>=NEED[h.a],cnt=s=>own(s).filter(rdy).length;
 
 /* 화면 */
 const I=d=>`<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const IC={b:I('<path d="M4 3l13 13M20 3L7 16M3.5 16.5l4 4M20.500 16.500l-4 4M5.500 18.500L3 21M18.500 18.500L21 21"/>'),h:I('<rect x="3.500" y="6" width="11" height="15" rx="1.500"/><path d="M9 3.200l11 2.600-3.200 13.600"/>'),e:I('<path d="M12 3l7.500 2.600v6c0 4.600-3.200 7.800-7.500 9.400-4.300-1.600-7.500-4.800-7.500-9.400v-6z"/><path d="M12 7.500v8M9 10.500h6"/>'),s:I('<path d="M4 9h15l-4.500-4.500M20 15H5l4.500 4.500"/>'),p:I('<path d="M12 2l2.500 7.500L22 12l-7.500 2.500L12 22l-2.500-7.500L2 12l7.500-2.500z"/>'),g:I('<path d="M4 7h9M18 7h2M4 17h2M11 17h9"/><circle cx="15.500" cy="7" r="2.400"/><circle cx="8.500" cy="17" r="2.400"/>')};
 /* 받은 그림을 쥐고 있어야 화면을 바꿀 때 카드가 비어 보이지 않는다 */
 const pics=[],img=(k,a='',x='')=>`<img src="art/${k}.webp" alt="${a}" decoding="sync" draggable="false" ${x}>`;
-const card=(h,big,tag='')=>`<span class="c" style="--g:${GC[h.g]}"><span class="a">${img(h.k,h.n,`style="transform-origin:${h.z}"`)}</span>${img((big?'f':'s')+h.g,'','class="f"')}${big?`<b class="np j">${h.n}</b>`:''}${tag}</span>`;
+const stars=n=>`<i class="ss" style="--n:${n}"></i>`;
+const card=(h,big,tag='')=>`<span class="c" style="--g:${GC[h.g]}"><span class="a">${img(h.k,h.n,`style="transform-origin:${h.z}"`)}</span>${img((big?'f':'s')+h.g,'','class="f"')}${h.a>=0?stars(h.a+1):''}${big?`<b class="np j">${h.n}</b>`:''}${tag}</span>`;
 const w01=v=>Math.max(0,Math.min(1,v)),bar=(k,v,c='')=>`<div class="bar ${c}"><i data-k="${k}" style="transform:scaleX(${w01(v)})"></i></div>`;
 const tn=n=>n>999?'999+':n;
 const tabs=s=>`<nav class="tabs" aria-label="화면">${[['b','전투'],['h','영웅',cnt(s)],['e','장비',plan(s).n],['p','뽑기',s.t]].map(([k,n,c])=>`<button data-a="tab" data-v="${k}"${s.tab==k?' class="on" aria-current="page"':''}>${IC[k]}${n}${c==null?'':`<span class="dot" data-k="d${k}"${c?'':' hidden'}>${tn(c)}</span>`}</button>`).join('')}</nav>`;
-const goal=s=>{const l=own(s).filter(h=>h.g<4).sort((a,b)=>(NEED[a.g]-a.d)-(NEED[b.g]-b.d)||b.g-a.g)[0];if(!l)return'';const r=rdy(l),n=cnt(s);
- return`<button class="goal ${r?'ok':''}" style="--g:${GC[l.g]}" data-a="${r?'up':'tab'}" data-v="p">${img(l.k,'',`style="object-position:${l.q}"`)}<span>${r?(n>1?`${n}명 승급하기`:`${l.n} 승급하기`):`${l.n}, <b>${NEED[l.g]-l.d}장</b> 더 모으면 ${G[l.g+1]}`}</span></button>`};
+const goal=s=>{const l=own(s).filter(h=>h.a<4).sort((a,b)=>(NEED[a.a]-a.d)-(NEED[b.a]-b.d)||mu(b)-mu(a))[0];if(!l)return'';const r=rdy(l),n=cnt(s);
+ return`<button class="goal ${r?'ok':''}" style="--g:${GC[l.g]}" data-a="${r?'up':'tab'}" data-v="p">${img(l.k,'',`style="object-position:${l.q}"`)}<span>${r?(n>1?`${n}명 승급하기`:`${l.n} 승급하기`):`${l.n}, <b>${NEED[l.a]-l.d}장</b> 더 모으면 별 ${l.a+2}개`}</span></button>`};
 const coin=s=>`<span class="au" aria-label="골드"><i></i><b data-k="au">${f(s.au)}</b></span>`,synT=s=>{const t=team(s),l=combo(t);return l.length?`${l.map(o=>`${FAM[o.r][0]} ${o.n}명`).join(', ')} <b>전투력 +${boost(t)}%</b>`:''};
 const hdH=s=>`<div class="r"><b class="j">${s.st}층</b><div class="dots">${[0,1,2,3,4].map(i=>`<i class="${i<s.k?'d':''}"></i>`).join('')}</div>${coin(s)}</div><div class="fn"><b class="j">${foeOf(s)[1]}</b>${s.k==4?'<em>보스</em>':''}</div>${bar('hp',s.hp/hpM(s))}${synT(s)?`<div class="sy">${synT(s)}</div>`:''}`;
 const lvH=s=>`<b class="j">Lv. ${s.lv}</b>${bar('xp',s.xp/need(s.lv),'x')}<span>전투력 <b>${f(P(s))}</b></span>`;
@@ -988,8 +993,8 @@ const recT=({r,t,n,p,good})=>{const on=!S.p&&(S.cm??-1)==r,d=p-P(S),x=r<0?'가�
  return`<button class="rc${on?' on':''}" data-a="mode" data-v="${r}"><b class="j">${x}${good?'<i>추천</i>':''}</b><em${!on&&d<0?' class="dn"':''}>${on?'출전 중':`전투력 ${d<0?'-':'+'}${f(Math.abs(d))}`}</em><span>${t.map(h=>img(h.k,h.n,`style="object-position:${h.q};--g:${GC[h.g]}"`)).join('')}</span><p>${r<0?(boost(t)?`조합 버프 +${boost(t)}%`:'강한 순서대로 4명'):n<2?'강한 순서대로 4명':`${FAM[r][0]} ${n}명<br>${RX[r]} +${BUF[n]}%`}</p></button>`};
 /* 영웅 목록은 등급별이나 계열별로 묶어 보여 준다. 고른 쪽을 이 기기에 기억한다 */
 let vw=0,vf=-1;try{vw=+localStorage.getItem(KEY+'-view')?1:0}catch{}
-const cell=(s,t)=>h=>s.h[h.id]?`<button class="hero ${rdy(h)?'rdy':''}" data-a="see" data-v="${h.id}">${card(h,0,t.includes(h.id)?'<span class="tag">출전</span>':'')}<b class="j">${h.n}</b><small class="po">전투력 ${f(pw(s,h))}</small>${h.g>3?'<small>최고 등급</small>':bar('',h.d/NEED[h.g],'x')+`<small>${rdy(h)?'승급 가능':`${h.d}/${NEED[h.g]}장`}</small>`}</button>`:`<button class="hero no" data-a="see" data-v="${h.id}">${card(h)}<b class="j">${h.n}</b><small>아직 없음</small></button>`;
-const groups=s=>{const l=H.map(h=>({...h,d:-1,...s.h[h.id]})),o=(a,b)=>!!s.h[b.id]-!!s.h[a.id]||rdy(b)-rdy(a)||b.g-a.g||b.d-a.d||a.id-b.id;
+const cell=(s,t)=>h=>s.h[h.id]?`<button class="hero ${rdy(h)?'rdy':''}" data-a="see" data-v="${h.id}">${card(h,0,t.includes(h.id)?'<span class="tag">출전</span>':'')}<b class="j">${h.n}</b><small class="po">전투력 ${f(pw(s,h))}</small>${h.a>3?'<small>별이 가득해요</small>':bar('',h.d/NEED[h.a],'x')+`<small>${rdy(h)?'승급 가능':`${h.d}/${NEED[h.a]}장`}</small>`}</button>`:`<button class="hero no" data-a="see" data-v="${h.id}">${card(h)}<b class="j">${h.n}</b><small>아직 없음</small></button>`;
+const groups=s=>{const l=H.map(h=>mg({...h,d:-1},s.h[h.id])),o=(a,b)=>!!s.h[b.id]-!!s.h[a.id]||rdy(b)-rdy(a)||mu(b)-mu(a)||b.d-a.d||a.id-b.id;
  return(vw?FAM.map(([n,x],r)=>[n,`전투력, ${x}`,'',l.filter(h=>h.r==r)]):[4,3,2,1,0].map(g=>[G[g],'',GC[g],l.filter(h=>h.g==g)])).filter((g,i)=>vf<0?g[3].length:i==vf).map(g=>[...g.slice(0,3),g[3].sort(o)])};
 /* 전체, 전설, 유니크처럼 골라 보는 단추. 게임을 새로 열면 전체부터 */
 const only=()=>`<div class="fl" role="group" aria-label="골라 보기">${['전체',...(vw?FAM.map(x=>x[0]):[4,3,2,1,0].map(g=>G[g]))].map((x,i)=>`<button data-a="only" data-v="${i-1}" aria-pressed="${i-1==vf}"${i-1==vf?' class="on"':''}${vw||!i?'':` style="--g:${GC[5-i]}"`}>${x}</button>`).join('')}</div>`;
@@ -998,11 +1003,11 @@ b:s=>`<div class="bat"><div class="scene" data-a="hit" role="button" tabindex="0
 h:s=>{const t=team(s).map(h=>h.id),n=cnt(s);
  return`<div class="top"><b class="j">내 영웅 ${own(s).length}명</b>${mine(s)?'<button class="ab" data-a="auto">강한 4명 자동 출전</button>':'<span>강한 4명이 자동 출전</span>'}</div><div class="tl"><button class="fb" data-a="fam"><span>${!s.p&&s.cm!=null?`${RT[s.cm]}, `:''}${synT(s)||'조합 버프 없음'}</span><u>추천 조합</u></button><div class="sg" role="group" aria-label="묶어 보기">${['등급별','계열별'].map((x,i)=>`<button data-a="view" data-v="${i}" aria-pressed="${i==vw}"${i==vw?' class="on"':''}>${x}</button>`).join('')}</div></div><div class="list">${only()}<div class="grid">${groups(s).map(([x,y,c,l])=>`<div class="gh"${c?` style="--g:${c}"`:''}><b class="j">${x}</b><span>${l.filter(h=>s.h[h.id]).length}/${l.length}명</span>${y?`<small>${y}</small>`:''}</div>${l.length?l.map(cell(s,t)).join(''):`<p class="q no0">지금은 ${x} 영웅이 없어요</p>`}`).join('')}</div></div><div class="ft"><button class="big" data-a="up" ${n?'':'disabled'}>${n?`모두 승급 (${n}명)`:'승급할 영웅이 없어요'}</button></div>`},
 e:s=>{const t=team(s),x=[2,3,4,5,6].map(o=>[OP[o],bon(s,o)]).filter(o=>o[1]),l=[...s.b].sort((a,b)=>it(a).k-it(b).k||gr(b)-gr(a)||worth(b,.25)-worth(a,.25));return`<div class="top"><b class="j">장비</b><button class="ab ae${ae?' on':''}" data-a="autoe" aria-pressed="${!!ae}">자동 강화 ${ae?'켜짐':'꺼짐'}</button>${coin(s)}</div><div class="list eq">${t.map((h,i)=>`<div class="er" style="--g:${GC[h.g]}">${img(h.k,'',`style="object-position:${h.q}"`)}<div><b class="j">${i+1}번 자리</b><small>${h.n}</small></div>${KIND.map((n,k)=>slot(s,i,k,`${i+1}번 자리`)).join('')}</div>`).join('')}<p class="q">${x.length?`옵션 합계: ${x.map(o=>`${o[0]} +${o[1]}%`).join(', ')}`:'장비는 자리에 붙어 있어서 영웅을 바꿔도 남아요'}</p><div class="gh"><b class="j">가방</b><span>${l.length}/${BAG*3}개</span>${l.length?'<button class="mt" data-a="melt">한꺼번에 분해</button>':''}</div>${l.length?`<div class="bag">${l.map(c=>{const{k,g}=it(c);return`<button class="sl" style="--g:${GC[g]}" data-a="it" data-v="${c}" aria-label="${ITEM[k][g]}, ${opts(c).join(', ')}"><span>${pic(k,g)}</span><small>+${IV[k][g]}%</small></button>`}).join('')}</div><p class="q">아이템을 누르면 끼우거나 분해할 수 있어요</p>`:'<p class="q">남는 아이템이 없어요. 보스를 잡으면 나와요</p>'}</div><div class="ft">${eqB(s)}</div>`},
-p:s=>{const k=LEG[s.py%LEG.length].k;return`<div class="ban">${img(k)}${img(k+'_c','','class="cut"')}<div class="sh"></div><div><h3>${PITY-s.py}번 안에 전설 확정</h3><p>뽑기권은 층을 깰 때마다 받습니다</p></div></div><div class="odds">${G.map((g,i)=>`<div style="--g:${GC[i]}">${g}<b class="j">${ODD[i]}%</b></div>`).join('')}</div><div class="ft"><button class="big" data-a="pull" ${s.t?'':'disabled'}>${pullT(s)}</button></div>`},
+p:s=>{const k=LEG[s.py%LEG.length].k;return`<div class="ban">${img(k)}${img(k+'_c','','class="cut"')}<div class="sh"></div><div><h3>${PITY-s.py}번 안에 전설 확정</h3><p>층을 깰 때마다 뽑기권 10장을 받습니다</p></div></div><div class="odds">${G.map((g,i)=>`<div style="--g:${GC[i]}">${g}<b class="j">${ODD[i]}%</b></div>`).join('')}</div><div class="ft"><button class="big" data-a="pull" ${s.t?'':'disabled'}>${pullT(s)}</button></div>`},
 open:s=>{const all=s.c.every(c=>c.o);return`<div class="ov"><div class="ray"></div><h3>${s.first?'첫 동료 5장':'뽑기 결과'}</h3><p data-k="msg" aria-live="polite">${msg(s)}</p><div class="cards ${s.c.length>6?'m':''}">${s.c.map((c,i)=>{const h=H[c.id];return`<button class="fc ${c.o?'o':''} ${h.g>1?'hi':''}" style="--g:${GC[h.g]};--w:${h.g*7}px" data-a="flip" data-v="${i}" aria-label="${c.o?face(c):`카드 ${i+1}`}"><div><span class="k"></span>${card(h,0,c.dup?'<span class="tag">+1장</span>':'<span class="tag n">새 영웅</span>')}</div>${s.c.length<7?`<b class="fnm j">${h.n}</b>`:''}</button>`}).join('')}</div><div class="ft" data-k="ob">${openB(s,all)}</div></div>`}};
 const ga=w=>w+((w.charCodeAt(w.length-1)-44032)%28?'이':'가');
 const face=c=>`${H[c.id].n}, ${G[H[c.id].g]}, ${c.dup?'한 장 더':'새 영웅'}`;
-const msg=s=>s.c.every(c=>c.o)?(s.first?`${ga(H[s.c[3].id].n)} 한 장 더! 같은 카드를 모으면 승급해요`:'같은 영웅은 승급에 쓰여요'):'카드를 눌러 뒤집어 보세요';
+const msg=s=>s.c.every(c=>c.o)?(s.first?`${ga(H[s.c[3].id].n)} 한 장 더! 같은 카드를 모으면 별이 늘어요`:'같은 카드를 모으면 별이 늘어요'):'카드를 눌러 뒤집어 보세요';
 const openB=(s,all)=>`<button class="big" data-a="${all?'done':'all'}">${all?(s.first?'바로 출전':'확인'):'한 번에 열기'}</button>`;
 const hm=s=>{const m=Math.max(1,Math.floor(s/60)),h=Math.floor(m/60);return[h&&h+'시간',m%60&&m%60+'분'].filter(Boolean).join(' ')};
 /* 바꿔 넣었을 때 파티 전투력이 얼마나 달라지는지 함께 보여 준다 */
@@ -1012,8 +1017,8 @@ const face1=(c,w,v)=>{const{k,g}=it(c);return`<div class="iw">${pic(k,g)}<div><b
 const dif=d=>`<small class="${d<0?'dn':'pl'}">${d<0?'-':'+'}${f(Math.abs(d))}</small>`;
 const M={
 off:o=>['자리를 비운 동안의 보상',`<div class="box"><h3>다녀오셨어요?</h3><div>${hm(Math.min(REST,o.s))} 동안 계속 싸웠어요</div><div class="n">경험치 +${f(o.x)}</div>${o.au>=1?`<div>골드 +${f(o.au)}</div>`:''}<p>${o.lv>o.l0?`Lv. ${o.l0} → Lv. ${o.lv}`:`지금 Lv. ${o.lv}`}</p>${o.s>=REST?'<p class="q">한 번에 8시간까지 쌓여요</p>':''}<button class="big" data-a="close">좋아요</button></div>`],
-up:o=>['승급 결과',`<h3 style="font-size:28px">승급!</h3><div class="up3 ${o.up.length>6?'xs':o.up.length>2?'sm':''}">${o.up.slice(0,12).map((h,i)=>`<div style="animation-delay:${i*.12}s">${card(h,o.up.length<3)}</div>`).join('')}</div><div class="box">${o.up.length>12?`<p>외 ${o.up.length-12}명도 함께 승급</p>`:''}${o.p>=1?`<div>전투력</div><div class="n">+${f(o.p)}</div>`:`<div>${o.nw.length?`${ga(o.nw.join(', '))} 새로 출전해요`:'출전하는 4명은 그대로예요'}</div>`}<button class="big" data-a="close">좋아요</button></div>`],
-see:o=>{const h={...H[o.id],...(S.h[o.id]||{d:0})},at=team(S).findIndex(t=>t.id==o.id);return[h.n,`${card(h,1)}<div class="g" style="--g:${GC[h.g]}">${G[h.g]} <span class="st">${'★'.repeat(h.g+1)}</span> ${FAM[h.r][0]}</div><p>${h.t}</p><div class="uk"><b>필살기 ${h.u}</b><p>${SK[h.k][0]}</p></div><p style="color:var(--ink)">${!S.h[o.id]?'뽑기에서 만날 수 있어요':h.g>3?`전투력 ${f(pw(S,h))}`:`전투력 ${f(pw(S,h))}, ${rdy(h)?'지금 승급할 수 있어요':`승급까지 ${NEED[h.g]-h.d}장`}`}</p>${S.h[o.id]&&own(S).length>4?`<button class="big" ${at<0?`data-a="put" data-v="${o.id}">출전시키기`:`data-a="swap" data-v="${at}">다른 영웅으로 교체`}</button>`:''}<button class="x" data-a="close">닫기</button>`]},
+up:o=>['승급 결과',`<h3 style="font-size:28px">승급! 별이 늘었어요</h3><div class="up3 ${o.up.length>6?'xs':o.up.length>2?'sm':''}">${o.up.slice(0,12).map((h,i)=>`<div style="animation-delay:${i*.12}s">${card(h,o.up.length<3)}</div>`).join('')}</div><div class="box">${o.up.length>12?`<p>외 ${o.up.length-12}명도 함께 승급</p>`:''}${o.p>=1?`<div>전투력</div><div class="n">+${f(o.p)}</div>`:`<div>${o.nw.length?`${ga(o.nw.join(', '))} 새로 출전해요`:'출전하는 4명은 그대로예요'}</div>`}<button class="big" data-a="close">좋아요</button></div>`],
+see:o=>{const h=mg(H[o.id],S.h[o.id]),at=team(S).findIndex(t=>t.id==o.id);return[h.n,`${card(h,1)}<div class="g" style="--g:${GC[h.g]}">${G[h.g]} ${h.a>=0?`<span class="st" role="img" aria-label="별 ${h.a+1}개">${'★'.repeat(h.a+1)}<i>${'★'.repeat(4-h.a)}</i></span> `:''}${FAM[h.r][0]}</div><p>${h.t}</p><div class="uk"><b>필살기 ${h.u}</b><p>${SK[h.k][0]}</p></div><p style="color:var(--ink)">${!S.h[o.id]?'뽑기에서 만날 수 있어요':h.a>3?`전투력 ${f(pw(S,h))}, 별이 가득해요`:`전투력 ${f(pw(S,h))}, ${rdy(h)?'지금 승급할 수 있어요':`${NEED[h.a]-h.d}장 더 모으면 별 ${h.a+2}개`}`}</p>${S.h[o.id]&&own(S).length>4?`<button class="big" ${at<0?`data-a="put" data-v="${o.id}">출전시키기`:`data-a="swap" data-v="${at}">다른 영웅으로 교체`}</button>`:''}<button class="x" data-a="close">닫기</button>`]},
 /* 교체: 나갈 자리(i)를 먼저 고르고 들어올 영웅을 고르거나, 들어올 영웅(id)을 먼저 고르고 나갈 사람을 고른다 */
 pick:o=>{const t=team(S),l=best(S).filter(h=>!t.some(x=>x.id==h.id)),n=t[o.i].n;return['영웅 교체',`<div class="box sw"><h3>영웅 교체</h3>${l.length?`<p>${n} 대신 누구를 넣을까요?<br>장비는 자리에 그대로 남아요</p><div class="pk">${l.map(h=>who1(h,o.i,h.id)).join('')}</div>`:'<p>아직 바꿀 영웅이 없어요.<br>뽑기에서 새 영웅을 만나 보세요</p>'}<button class="big" data-a="${mine(S)?'auto':'close'}">${mine(S)?'강한 4명 자동 출전':'닫기'}</button>${mine(S)?'<button class="m" data-a="close">닫기</button>':''}</div>`]},
 put:o=>['영웅 교체',`<div class="box sw"><h3>영웅 교체</h3><p>${H[o.id].n}, 누구 대신 넣을까요?</p><div class="pk two">${team(S).map((h,i)=>who1(h,i,o.id)).join('')}</div><button class="big" data-a="close">닫기</button></div>`],
@@ -1034,7 +1039,7 @@ const view=s=>{const m=out?{k:'out'}:s.m;return`<div class="all"${m?' inert':''}
 /* 상태 */
 const RN=n=>Math.floor(Math.random()*n),pick=g=>{const l=H.filter(h=>h.g==g);return l[RN(l.length)].id};
 const fresh=()=>{const n=H.filter(h=>!h.g).map(h=>h.id).sort(()=>Math.random()-.5).slice(0,3),r=pick(1);
- return{tab:'b',first:1,lv:1,xp:0,st:1,k:0,hp:hpM({st:1,k:0}),gz:0,t:0,py:0,h:{},...kit(1),m:null,c:[n[0],n[1],n[2],n[0],r].map((id,i)=>({id,dup:i==3}))}};
+ return{tab:'b',first:1,tp:1,lv:1,xp:0,st:1,k:0,hp:hpM({st:1,k:0}),gz:0,t:0,py:0,h:{},...kit(1),m:null,c:[n[0],n[1],n[2],n[0],r].map((id,i)=>({id,dup:i==3}))}};
 const el=document.getElementById('game'),$=q=>el.querySelector(q),calm=matchMedia('(prefers-reduced-motion:reduce)').matches,now=()=>performance.now();
 let S,out=null,ac,last=0,turn=0,drawn=0,ret=null;
 
@@ -1047,14 +1052,16 @@ const lim=(v,a,b,d)=>Number.isFinite(v)?Math.min(b,Math.max(a,v)):d;
 const one=(v,k,n)=>okI(v,k)?v:v>=0&&v<5?made(k,Math.floor(v),seed(n)):-1,sack=b=>{if(!Array.isArray(b))return[];const l=b.length==15&&b.every(n=>!(n>=1e8))?b.flatMap((n,i)=>Array.from({length:Math.floor(lim(n,0,4,0))},(_,j)=>made(Math.floor(i/5),i%5,seed(i*9+j+77)))):b.filter(c=>okI(c)),n=[0,0,0];return l.filter(c=>n[it(c).k]++<BAG)};
 /* 어떤 기록이 와도 쓸 수 있는 값으로 고친다. 영웅이 한 명도 없으면 못 쓰는 기록이다 */
 const clean=o=>{if(!o||typeof o!='object'||!o.h||typeof o.h!='object')return null;const h={};
- for(const c of H){const a=o.h[c.id];if(a&&typeof a=='object')h[c.id]={g:lim(Math.floor(a.g),c.g,4,c.g),d:lim(Math.floor(a.d),0,1e6,0)}}
+ for(const c of H){const a=o.h[c.id];if(a&&typeof a=='object')h[c.id]={g:lim(Math.floor(a.g),c.g,c.g+4,c.g),d:lim(Math.floor(a.d),0,1e6,0)}}
  if(!Object.keys(h).length)return null;const n=(k,a,b)=>Math.floor(lim(o[k],a,b,a)),s={tab:'b',first:0,c:null,m:null,h,lv:n('lv',1,LMAX),st:n('st',1,1e7),k:n('k',0,4),t:n('t',0,1e6),py:n('py',0,PITY-1),gz:lim(o.gz,0,50,0)};
  const ar=(a,m,l,h)=>Array.from({length:m},(_,i)=>Math.floor(lim(a&&a[i],l,h,l)));Object.assign(s,Array.isArray(o.q||o.e)?{e:Array.from({length:12},(_,i)=>one((o.q||o.e)[i],i%3,s.st*12+i)),w:ar(o.w,12,0,999),b:sack(o.i||o.b),au:lim(o.au,0,1e200,0)}:{...kit(s.st),nu:s.st>1?1:0});
  if(Array.isArray(o.p)){const p=[...new Set(o.p.map(Number))].filter(i=>h[i]).slice(0,4);if(p.length)s.p=p}
  if(Number.isInteger(o.cm)&&FAM[o.cm]&&!s.p)s.cm=o.cm;
+ /* 층마다 1장(다섯 층마다 10장)이던 때의 기록은 지금까지 깬 층의 모자란 뽑기권을 한 번만 채워 준다 */
+ if(!o.tp&&s.st>1){const n=s.st-1;s.t+=Math.min(1000,9*(n-1-Math.floor(n/5)))}s.tp=1;
  s.xp=lim(o.xp,0,need(s.lv)*.999,0);const m=hpM(s);s.hp=lim(o.hp,0,m,m)||m;return s};
 const good=r=>!!r&&Number.isFinite(r.ep)&&Number.isFinite(r.T)&&(r.S===null||!!clean(r.S)),later=(a,b)=>a.ep!=b.ep?a.ep>b.ep:a.T>b.T;
-const rec=()=>({v:1,ep:EP,sid:SID,T:Date.now(),w:wiped,S:S.first?null:{lv:S.lv,xp:S.xp,st:S.st,k:S.k,hp:S.hp,gz:S.gz,t:S.t,py:S.py,h:S.h,p:S.p||null,cm:S.cm??null,q:S.e,w:S.w,i:S.b,au:S.au}});
+const rec=()=>({v:1,ep:EP,sid:SID,T:Date.now(),w:wiped,S:S.first?null:{lv:S.lv,xp:S.xp,st:S.st,k:S.k,hp:S.hp,gz:S.gz,t:S.t,py:S.py,h:S.h,p:S.p||null,cm:S.cm??null,q:S.e,w:S.w,i:S.b,au:S.au,tp:1}});
 const load=()=>{try{const r=JSON.parse(localStorage.getItem(KEY));return good(r)?r:null}catch{return null}};
 /* 전투가 없던 옛 게임의 기록. 영웅, 층, 뽑기권은 그대로 두고, 레벨이 층에 비해 낮으면 그 층에서 싸울 만큼 올려 준다 */
 const legacy=o=>{const s=clean(o);if(!s)return null;const m=P(s)/(400*1.07**(s.lv-1)),x=lim(o.xp/(120*1.2**(s.lv-1)),0,.999,0);
@@ -1063,7 +1070,7 @@ const older=()=>{try{return legacy(JSON.parse(localStorage.getItem('ddakkak1')))
 /* 두 기록을 하나로 합친다. add 는 폰과 PC에서 따로 하던 옛 기록이라 카드를 더하고, 아니면 한 기록에서 갈라진 것이라 영웅마다 많은 쪽을 쓴다.
    영웅, 등급, 층, 레벨은 어느 쪽 것도 잃지 않는다. 뽑기권은 더 멀리 간 쪽 것이다(많은 쪽을 쓰면 이미 쓴 것이 되살아난다).
    비기면 a 를 쓰므로, b 가 a 의 지난 모습이면 결과는 a 그대로다 */
-const cost=(c,g)=>NEED.slice(c.g,g).reduce((m,n)=>m+n,0),tot=(c,o)=>o?o.d+1+cost(c,o.g):0;
+const cost=(c,g)=>NEED.slice(0,g-c.g).reduce((m,n)=>m+n,0),tot=(c,o)=>o?o.d+1+cost(c,o.g):0;
 /* 아이템과 골드는 더 많이 모은 쪽 것을 통째로 쓴다 */
 const gear=s=>s.w.reduce((a,n)=>a+n*100,0)+s.e.reduce((a,c)=>a+(gr(c)+1)*2,0)+s.b.length;
 const join=(a,b,add)=>{const h={},gr=gear(b)>gear(a)?b:a,hi=b.lv>a.lv||(b.lv==a.lv&&b.xp>a.xp)?b:a,top=b.st*5+b.k>a.st*5+a.k?b:a;
@@ -1130,7 +1137,7 @@ const fell=(boss,fl,tk,o)=>{badge();if(live()){const[W,Q]=Battle.size;Battle.num
  if(fl){toast(fl>1?`${S.st-fl}층부터 ${S.st-1}층까지 돌파`:`${S.st-1}층 돌파`,`뽑기권 ${tk}장`);chime(523,[0,4,7],.07)}else if(nb)setTimeout(()=>{if(live()&&S.k==4)toast(foeOf(S)[1],'보스 등장')},1000)};
 /* 경험치는 준 피해만큼 들어온다. 남은 피해로 다음 몬스터까지 통째로 잡히면 건너뛴다 */
 const hurt=(d,big)=>{if(now()<rest)return;if(ulting&&!big)d=Math.min(d,S.hp*.5);const boss=S.k==4;let x=Math.min(d,S.hp)*exM(S.st)/hpM({st:S.st,k:0});S.hp-=d;if(eco)eco.a+=d;
- if(S.hp<=0){let v=-S.hp,fl=0,tk=0,i=0;const o={au:0};for(;;){loot(S.k==4,o);if(++S.k>4){S.k=0;const r=S.st==1||S.st%5==0?10:1;S.t+=r;tk+=r;S.st++;fl++}const m=hpM(S);if(v<m||++i>500){S.hp=m;break}v-=m;x+=exM(S.st)*(S.k==4?bossF(S.st):1)}S.au+=o.au;fell(boss,fl,tk,o)}
+ if(S.hp<=0){let v=-S.hp,fl=0,tk=0,i=0;const o={au:0};for(;;){loot(S.k==4,o);if(++S.k>4){S.k=0;S.t+=10;tk+=10;S.st++;fl++}const m=hpM(S);if(v<m||++i>500){S.hp=m;break}v-=m;x+=exM(S.st)*(S.k==4?bossF(S.st):1)}S.au+=o.au;fell(boss,fl,tk,o)}
  if(gain(x*expM(S)*(1+fon('xb')))){set('.lv',lvH(S));if(live()&&now()-cheered>1500){cheered=now();Battle.cheer();chime(660,[0,7],.05)}}};
 const vs=x=>S.k==4?x*(1+bon(S,6)/100):x,ultD=()=>vs(P(S)*1.6*(1+perk(S,4)+bon(S,5)/100));
 /* 필살기의 덤. ft 는 싸운 시간(초), bf 는 걸려 있는 효과, ev 는 나중에 터질 피해다. 저장하지 않는다 */
@@ -1196,7 +1203,7 @@ const A={
  done(){const first=S.first;if(first){S.c.forEach(c=>add(c.id));S.first=0;S.tab='b';S.hp=hpM(S);/* 그림이 뜰 때까지 첫 싸움을 미룬다 */hint=1;rest=now()+9e3}S.c=null;if(S.n){S.m=S.n;S.n=null}save(1)},
  pull(){if(!S.t||S.c)return 1;const n=Math.min(10,S.t);S.t-=n;S.c=[...Array(n)].map(()=>{let r=Math.random()*100,g=0;while(g<4&&r>=ODD[g])r-=ODD[g++];if(++S.py>=PITY)g=4;if(g==4)S.py=0;const id=pick(g),dup=!!S.h[id];add(id);return{id,dup}});Battle.pre(team(S).map(h=>h.k));save(1)},
  /* 주소를 보낸다. 공유 창이 없으면 복사하고 단추 글자로 알린다 */share(){const u=location.href.split(/[?#]/)[0],say=x=>{const b=document.querySelector('[data-a=share]');if(b)b.textContent=x},copy=()=>navigator.clipboard.writeText(u).then(()=>say('주소를 복사했어요'),()=>say(u));if(navigator.share)navigator.share({title:'잿빛 왕관',url:u}).catch(e=>{if(e.name!='AbortError'){if(navigator.clipboard)copy();else say(u)}});else if(navigator.clipboard)copy();else say(u);return 1},
- up(){const p=P(S),t0=team(S).map(h=>h.id),l=[];for(const i in S.h){const o=S.h[i];let u=0;while(rdy(o)){o.d-=NEED[o.g];o.g++;u=1}if(u)l.push({...H[i],g:o.g})}if(!l.length)return 1;l.sort((a,b)=>b.g-a.g);S.m={k:'up',up:l,p:P(S)-p,nw:team(S).filter(h=>!t0.includes(h.id)).map(h=>h.n)};chime(392,[0,4,7,12],.1,90);save(1)},
+ up(){const p=P(S),t0=team(S).map(h=>h.id),l=[];for(const i in S.h){const o=S.h[i],g0=H[i].g;let u=0;while(o.g-g0<4&&o.d>=NEED[o.g-g0]){o.d-=NEED[o.g-g0];o.g++;u=1}if(u)l.push(mg(H[i],o))}if(!l.length)return 1;l.sort((a,b)=>mu(b)-mu(a));S.m={k:'up',up:l,p:P(S)-p,nw:team(S).filter(h=>!t0.includes(h.id)).map(h=>h.n)};chime(392,[0,4,7,12],.1,90);save(1)},
  swap(v){S.m={k:'pick',i:+v}},put(v){S.m={k:'put',id:+v}},
  /* 창이 막 열렸을 때의 연타로 엉뚱한 영웅이 뽑히지 않게 한다 */
  set(v){if(now()-drawn<350)return 1;const[i,id]=v.split(',').map(Number),p=team(S).map(h=>h.id);if(!S.h[id]||p.includes(id)||!(i<p.length))return 1;p[i]=id;S.p=p;S.cm=null;S.m=null;save(1);draw();toast(H[id].n,'새로 출전해요');return 1},
